@@ -13,4 +13,4 @@ IMAGES_DIR = os.environ.get("IMAGES_DIR", "/mnt/storage/iris-images")
 
 # Bare-metal on the homelab host (see README) — reachable on the LAN
 # directly by IP:port, no Ingress/hostname since this never runs in K3s.
-PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "http://192.168.1.157:8100")
+PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "http://100.110.64.46:8100")
